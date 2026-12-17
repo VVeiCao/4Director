@@ -1,6 +1,7 @@
 <p align="center"><img src="assets/logo.png" width="300" alt="4Director"></p>
 
 <h1 align="center">4Director: Controlling Video World Models with Rigid&nbsp;3D&nbsp;Geometry</h1>
+<h4 align="center">ICLR 2027</h4>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2610.02160"><img src="https://img.shields.io/badge/arXiv-2610.02160-b31b1b.svg?style=for-the-badge" alt="arXiv"></a>
@@ -81,6 +82,10 @@ One input image becomes an editable 4D scene, and every control below is a rigid
 <td align="center"><img src="assets/cases/joint-camera/output.webp" width="300" alt="Hiker, Camel and camera generated video"></td>
 </tr>
 </table>
+
+## 🔥 News
+
+- **December 2026**: 🎉 4Director is accepted to ICLR 2027!
 
 ## Installation
 
@@ -217,14 +222,12 @@ under the [DINOv3 License](https://huggingface.co/camenduru/dinov3-vitl16-pretra
 If you find 4Director useful, please cite:
 
 ```bibtex
-@misc{cao20264directorcontrollingvideoworld,
+@inproceedings{cao20274director,
   title={4Director: Controlling Video World Models with Rigid 3D Geometry},
   author={Wei Cao and Hao Zhang and Vikram Voleti and Yuqun Wu and Mallikarjun B R and Shimon Vainer and Mark Boss and Yaoyao Liu},
-  year={2026},
-  eprint={2610.02160},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2610.02160},
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027},
+  url={https://arxiv.org/abs/2610.02160}
 }
 ```
 
