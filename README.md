@@ -1,9 +1,10 @@
 <p align="center"><img src="assets/logo.png" width="300" alt="4Director"></p>
 
 <h1 align="center">4Director: Controlling Video World Models with Rigid&nbsp;3D&nbsp;Geometry</h1>
-<h4 align="center">ICLR 2027</h4>
+<h3 align="center">ICLR 2027</h3>
 
 <p align="center">
+  <a href="https://iclr.cc/Conferences/2027"><img src="https://img.shields.io/badge/ICLR-2027-1b6ac9.svg?style=for-the-badge" alt="ICLR 2027"></a>
   <a href="https://arxiv.org/abs/2610.02160"><img src="https://img.shields.io/badge/arXiv-2610.02160-b31b1b.svg?style=for-the-badge" alt="arXiv"></a>
   <a href="https://stability-ai.github.io/4director/"><img src="https://img.shields.io/badge/Project-Page-green.svg?style=for-the-badge" alt="Project Page"></a>
 </p>
